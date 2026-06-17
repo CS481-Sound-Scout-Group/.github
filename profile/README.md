@@ -77,7 +77,7 @@ Sound Scout is built as a modular, cloud-based system:
 ![Sound Scout Live Map](./resources/live-map.png)
 
 <!-- TODO: to add once built from draw.io -->
-![Architecture Diagram](./resources/architecture.png)
+![Architecture Diagram](./resources/soundscout_refined_user_flow.drawio.png)
 
 
 
