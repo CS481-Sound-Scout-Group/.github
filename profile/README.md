@@ -13,7 +13,6 @@ Sound Scout collects audio from distributed microphones, applies machine learnin
 **Key problems we solve:**
 * Urban noise is unstructured and hard to interpret
 * Existing tools don’t provide accessible, location-based sound context
-* Privacy concerns make traditional audio monitoring risky
 
 **Our solution:**  
 Sound awareness without surveillance.
