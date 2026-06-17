@@ -1,5 +1,7 @@
 # Sound Scout
 
+**Website:** [sound-scout.com](https://sound-scout.com)
+
 **Sound Scout** turns chaotic urban noise into clear, actionable information.
 
 Cities are full of sounds that go unnoticed—traffic, construction, alarms, crowds—yet these sounds carry important signals about safety, livability, and activity. Sound Scout automatically classifies urban sounds and maps where they’re happening in near real time, helping communities, businesses, and individuals better understand their environments.
